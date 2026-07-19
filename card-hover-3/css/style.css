@@ -1,0 +1,108 @@
+:root{
+    --primary-color : #2DA884;
+    --title-size : 18px;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, "Segoe UI", sans-serif;
+}
+.page-wrapper{
+    width: 100%;
+    height: 100vh;
+    background-color: #1c2b3a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.d-flex{
+    display: flex;
+}
+.justify-content-between{
+    justify-content: space-between;
+}
+
+.event-card{
+    width: 300px;
+    background-color: white;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.event-card-image{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s;
+}
+.event-card:hover .event-card-image{
+    height: 0;
+}
+
+.event-card-info{
+    padding: 6% 8%;
+}
+.event-card-top{
+    align-items: center;
+}
+.event-card-info h4{
+    font-size: var(--title-size);
+    letter-spacing: 1px;
+    color: #1c2b3a;
+}
+.event-date{
+    font-size: 13px;
+    color: #999;
+    margin-top: 3px;
+}
+.event-flag{
+    width: 30px;
+}
+
+.event-seats{
+    font-size: 12px;
+    color: #999;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: 0.4s;
+}
+.event-card:hover .event-seats{
+    max-height: 30px;
+    opacity: 1;
+    margin-top: 8%;
+}
+
+hr{
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 6% 0%;
+}
+
+.event-card-desc{
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: 0.5s;
+}
+.event-card-desc p{
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 6%;
+}
+.event-details-link{
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.event-card:hover .event-card-desc{
+    max-height: 300px;
+    opacity: 1;
+}

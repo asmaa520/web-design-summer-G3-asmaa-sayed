@@ -1,0 +1,155 @@
+:root{
+    --primary-color : #2DA884;
+    --section-padding : 5% 0%;
+    --title-size : 25px;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, "Segoe UI", sans-serif;
+}
+.container{
+    width: 80%;
+    margin: auto;
+}
+.padding-top-bottom{
+    padding: var(--section-padding);
+}
+.d-flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+.justify-content-between{
+    justify-content: space-between;
+}
+
+.option-card{
+    width: 32%;
+    background-color: #eaf5f1;
+    padding: 3%;
+    padding-top: 6%;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    position: relative;
+    overflow: hidden;
+    transition: 0.4s;
+}
+.option-card h4{
+    font-size: var(--title-size);
+    margin-bottom: 3%;
+    color: #333;
+    transition: 0.4s;
+}
+.option-card p{
+    color: #777;
+    font-size: 14px;
+    transition: 0.4s;
+}
+.ribbon{
+    width: 40px;
+    height: 40px;
+    background-color: var(--primary-color);
+    position: absolute;
+    top: 0;
+    right: 0;
+    border-radius: 0 0 0 40px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    padding: 5px;
+    transition: 0.4s;
+}
+.ribbon i{
+    color: white;
+    font-size: 12px;
+}
+
+.card-bg:hover{
+    background-color: var(--primary-color);
+}
+.card-bg:hover h4{
+    color: white;
+}
+.card-bg:hover p{
+    color: rgba(255,255,255,0.85);
+}
+.card-bg:hover .ribbon{
+    background-color: white;
+}
+.card-bg:hover .ribbon i{
+    color: var(--primary-color);
+}
+
+.card-shadow:hover{
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+    background-color: white;
+}
+.card-shadow:hover .ribbon{
+    background-color: var(--primary-color);
+}
+
+.card-border:hover{
+    border-color: var(--primary-color);
+    background-color: white;
+}
+.card-border:hover .ribbon{
+    background-color: var(--primary-color);
+}
+
+.option-card-alt{
+    width: 32%;
+    background-color: white;
+    border: 2px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 3%;
+    position: relative;
+    margin: auto;
+    transition: 0.4s;
+}
+.option-card-alt i{
+    font-size: 30px;
+    color: #999;
+    margin-bottom: 5%;
+    display: block;
+    transition: 0.4s;
+}
+.option-card-alt h4{
+    font-size: var(--title-size);
+    margin-bottom: 3%;
+    color: #444;
+}
+.option-card-alt p{
+    color: #888;
+    font-size: 14px;
+}
+.option-card-alt::before{
+    content: "";
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    width: 0%;
+    height: 2px;
+    background-color: #d63384;
+    transition: 0.4s;
+}
+.option-card-alt::after{
+    content: "";
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    width: 2px;
+    height: 0%;
+    background-color: #d63384;
+    transition: 0.4s 0.2s;
+}
+.option-card-alt:hover::before{
+    width: 100%;
+}
+.option-card-alt:hover::after{
+    height: 100%;
+}
+.option-card-alt:hover i{
+    color: #d63384;
+    font-size: 45px;
+}
